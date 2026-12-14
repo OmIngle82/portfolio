@@ -422,7 +422,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 6px; /* Reduced gap for mobile fit */
+  gap: 4px; /* Reduced gap for mobile fit with 9 icons */
   padding: 6px 8px; /* Reduced padding for mobile fit */
   border-radius: 9999px;
   position: relative;
@@ -517,9 +517,9 @@ body {
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  width: 36px;
-  height: 36px;
-  padding: 8px;
+  width: 32px;
+  height: 32px;
+  padding: 6px;
   flex-shrink: 0;
   background: transparent;
   border-radius: 9999px;
@@ -527,6 +527,14 @@ body {
   border: none;
   z-index: 1;
   transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+@media (min-width: 640px) {
+  .glass-tray-btn {
+    width: 36px;
+    height: 36px;
+    padding: 8px;
+  }
 }
 
 .glass-tray-btn::before {

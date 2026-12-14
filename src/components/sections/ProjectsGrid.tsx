@@ -7,56 +7,63 @@ import { ProjectTray } from "@/components/ui/ProjectTray";
 import { useIsMobile } from "@/hooks/useIsMobile";
 
 const projectsData: Record<number, { title: string; desc: string; features: string[]; github: string; live: string; }> = {
-  0: { 
+  0: {
+    title: "AI Career Filter Agent",
+    desc: "Full-stack career intelligence & job-hunt CRM filtering internships, jobs, and exams via multi-provider AI and Telegram.",
+    features: ["Next.js 16 PWA & FastAPI + Supabase", "3-Tier AI Chain (Gemini → Groq → OpenRouter)", "Hybrid Local-First Career Co-Pilot Agent", "Zero-RAM ATS Poller & Exam Radar", "Telegram Bot Alerts & Applied CRM Pipeline"],
+    github: "https://github.com/OmIngle82/AI-Career-Opportunity-Filter-Agent",
+    live: "https://ai-career-opportunity-filter-agent.vercel.app"
+  },
+  1: { 
     title: "CropGuard AI", 
     desc: "Offline-first Progressive Web App empowering farmers with instant, AI-driven crop disease diagnosis.", 
     features: ["TensorFlow.js & Google Gemini API", "Offline-first PWA architecture", "Real-time leaf disease detection", "Localized UI for rural farming communities", "Cloud Firestore backend synchronization"],
     github: "https://github.com/OmIngle82/cropguard-ai",
     live: "https://cropguard-ai-official.vercel.app/login"
   },
-  1: { 
+  2: { 
     title: "AI Movie Recommender", 
     desc: "Content-based machine learning platform delivering highly accurate, personalized movie suggestions.", 
     features: ["Python, Pandas, & Scikit-learn", "Custom NLP pipeline for feature extraction", "Cosine similarity algorithm integration", "Interactive Streamlit frontend UI", "Deployed and hosted on Hugging Face Spaces"],
     github: "https://huggingface.co/spaces/OmIngle/movie_recommender/tree/main",
     live: "https://huggingface.co/spaces/OmIngle/movie_recommender"
   },
-  2: { 
+  3: { 
     title: "ExamVault", 
     desc: "Next-gen AI-enhanced examination platform featuring real-time proctoring and violation tracking.", 
     features: ["Next.js & React full-stack framework", "Real-time face detection & tracking", "Automated proctoring violation alerts", "Secure test delivery & response logging", "Responsive, accessible UI/UX"],
     github: "https://github.com/OmIngle82/ExamVault",
     live: "https://exam-vault-beryl.vercel.app/login"
   },
-  3: { 
+  4: { 
     title: "Smart Policy Retrieval", 
     desc: "Advanced RAG platform for seamless data ingestion, vector search, and intelligent document querying.", 
     features: ["FastAPI & LangChain orchestration", "ChromaDB vector embeddings", "Context-aware document retrieval", "High-throughput microservice architecture", "Automated document processing pipeline"],
     github: "https://github.com/OmIngle82/Smart-Policy-Retrieval-System",
     live: "#"
   },
-  4: { 
+  5: { 
     title: "TaskMate", 
     desc: "Web-hosted personalized task management platform built for efficiency and real-time state persistence.", 
     features: ["Dynamic web frontend interface", "Google Cloud & Firebase integration", "Real-time task synchronization", "State management & session persistence", "Clean, accessible dashboard design"],
     github: "https://github.com/OmIngle82/TaskMate",
     live: "https://omingle82.github.io/TaskMate/#"
   },
-  5: {
+  6: {
     title: "Banking Simulator",
     desc: "Robust banking simulation application managing customer accounts and secure transactions.",
     features: ["Core Java & OOP principles", "Secure transaction processing", "Java Collections data storage", "Strict exception handling", "Rigorous logic testing"],
     github: "#",
     live: "#"
   },
-  6: {
+  7: {
     title: "Movie Management",
     desc: "Backend management system to securely add, update, retrieve, and delete movie records.",
     features: ["Java & JDBC integration", "Relational MySQL database", "Secure prepared statements", "Complex SQL queries", "Efficient data retrieval"],
     github: "#",
     live: "#"
   },
-  7: {
+  8: {
     title: "Java Utilities",
     desc: "Suite of backend console applications designed to automate administrative and financial tasks.",
     features: ["Student Management System CRUD", "Employee Tax Calculator", "Core Java & Collections", "Strict OOP principles", "Clean code architecture"],
